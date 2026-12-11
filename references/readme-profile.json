@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 388｜Folk-Craft Window Emblem: keeps the photograph in the upper half and recasts its spatial structure and main subject below as a small, centred folk-craft emblem on warm oatmeal. A broad frame shape holds a smaller subject silhouette, with flat fills, carved-out pale motifs and rough dry-brush edges; the muted colours follow the photograph, led by a deep warm tone and touched with one quiet cool accent. Open space surrounds the mark, with a widely tracked object-or-place title and a smaller English word beneath it. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-388 or asks for a Nordic folk-craft emblem, cutout silhouette, rough handmade mark or oatmeal label from a photo.",
+  "short_description": "窗框徽记：把照片里的空间与主体收成暖燕麦底上的民艺剪影徽记",
+  "zh-CN": {
+    "name": "窗框徽记",
+    "tagline": "把照片里的空间和主体收成一枚温厚的民艺徽记。",
+    "look": "上半保留真实照片，下半把空间概括成一个大框形，让缩小的主体剪影落在框内。深暖色平涂构成主要形状，浅色镂空从中刻出小意象，干擦飞白的粗边带出手作痕迹，主体另用一色且不勾轮廓；配色随照片变化，以含灰中调为主，再点一抹低纯度冷色。徽记与字聚在下半中央，周围是暖燕麦色的宽阔空白；图形下方排一行字距疏朗的物件或地点名称，旁边配更小的英文词。",
+    "traits": [
+      "框形与主体剪影",
+      "正负形镂空小意象",
+      "干擦飞白粗边",
+      "暖燕麦色留白",
+      "题签式双语字样"
+    ],
+    "good": [
+      "主体和空间轮廓清楚的照片：窗边的猫、门前的人",
+      "单个日常物件及其周围结构：茶杯与桌面、花盆与窗台",
+      "有明确框形或建筑轮廓的地点：旧门、窄巷"
+    ],
+    "poor": [
+      "主体太多或空间关系难以概括的拥挤场景",
+      "需要保留细节、照片质感或复杂色彩的题材",
+      "要求在留白处加装饰，或把字改成感悟句的画面"
+    ]
+  },
+  "en": {
+    "name": "Folk-Craft Window Emblem",
+    "tagline": "Turns a photo’s space and main subject into a warm folk-craft emblem.",
+    "look": "The upper half remains a photograph; below, the space becomes a broad frame shape with a smaller silhouette of the subject set inside it. Flat deep-warm fills form the main mark, pale cut-outs carve small motifs from the frame, and dry-brushed broken edges give it a handmade surface; the inner subject uses a second colour without an outline. Muted mid-tones follow the photo, with one restrained cool accent. The emblem and lettering gather in the centre of the lower half, surrounded by warm oatmeal space. A widely spaced object or place name sits directly beneath the mark, accompanied by a smaller English word.",
+    "traits": [
+      "Framed subject silhouette",
+      "Carved positive-negative motifs",
+      "Rough dry-brush edges",
+      "Warm oatmeal space",
+      "Small paired lettering"
+    ],
+    "good": [
+      "Photos with clear spatial structure and one subject, such as a cat at a window or a person by a door",
+      "Everyday objects with a readable setting, such as a cup on a table or a plant on a sill",
+      "Places with a distinct frame or building shape, such as an old doorway or narrow lane"
+    ],
+    "poor": [
+      "Crowded scenes with too many subjects or unclear spatial relations",
+      "Subjects that depend on fine detail, photographic texture or complex colour",
+      "Requests to fill the open space with decoration or replace the label with a reflective sentence"
+    ]
+  },
+  "ja": {
+    "name": "窓枠の民芸紋章",
+    "tagline": "写真の空間と主役を、温もりのある民芸風の紋章にまとめます。",
+    "look": "上半分には写真らしさを残し、下半分では空間を大きな枠の形にまとめ、その中に小さくした主役のシルエットを置きます。深みのある暖色のベタ塗りを中心に、淡い抜きで小さな模様を刻み、ドライブラシのかすれた粗い縁で手仕事の質感を出します。枠内の主役は別の一色で塗り、輪郭線は付けません。写真に合わせた灰みの中間色に、彩度を抑えた寒色を一点添えます。紋章と文字は下半分の中央に小さくまとまり、暖かいオートミール色の余白に囲まれます。図柄のすぐ下に、物や場所の名前をゆったりした字間で置き、添え字として小さな英単語を添えます。",
+    "traits": [
+      "枠の中の主役シルエット",
+      "抜きで刻む小模様",
+      "ドライブラシのかすれ縁",
+      "オートミール色の余白",
+      "小さな添え英単語"
+    ],
+    "good": [
+      "窓辺の猫や戸口の人など、空間と主役が読み取りやすい写真",
+      "卓上のカップや窓辺の鉢植えなど、周囲の形も分かる日用品",
+      "古い扉や細い路地など、枠や建物の形がはっきりした場所"
+    ],
+    "poor": [
+      "主役が多く、空間の関係をまとめにくい混雑した場面",
+      "細部や写真の質感、複雑な色を残す必要がある題材",
+      "余白に飾りを加えたり、題字を感想文にしたりする指定"
+    ]
+  },
+  "ko": {
+    "name": "창틀 민예 문장",
+    "tagline": "사진의 공간과 주인공을 따뜻한 민예 문장으로 담아냅니다.",
+    "look": "위쪽 절반은 사진의 모습을 유지하고, 아래쪽은 공간을 넓은 틀 형태로 단순화해 그 안에 작아진 주인공 실루엣을 놓습니다. 짙고 따뜻한 색의 면을 중심으로, 밝은 여백을 파내 작은 모티프를 만들고 마른 붓으로 긁힌 듯한 거친 가장자리를 살립니다. 틀 안의 주인공은 윤곽선 없이 다른 한 가지 색으로 표현합니다. 사진에 따라 회색 기운이 도는 중간색을 고르고, 채도가 낮은 차가운 색을 한 점 더합니다. 문장과 글자는 아래쪽 중앙의 작은 영역에 모이며, 따뜻한 오트밀색 여백이 둘러쌉니다. 그림 바로 아래에는 사물이나 장소 이름을 글자 사이를 넓혀 적고, 작은 영어 단어를 곁들입니다.",
+    "traits": [
+      "틀 안의 주인공 실루엣",
+      "파내어 만든 작은 모티프",
+      "마른 붓의 거친 가장자리",
+      "따뜻한 오트밀색 여백",
+      "작은 영어 보조 글자"
+    ],
+    "good": [
+      "창가의 고양이나 문 앞의 사람처럼 공간과 주인공이 또렷한 사진",
+      "탁자 위 찻잔이나 창턱의 화분처럼 주변 구조가 읽히는 일상 물건",
+      "오래된 문이나 좁은 골목처럼 틀과 건물 형태가 분명한 장소"
+    ],
+    "poor": [
+      "주체가 너무 많거나 공간 관계를 단순화하기 어려운 복잡한 장면",
+      "세부 묘사, 사진 질감, 복잡한 색을 보존해야 하는 대상",
+      "여백에 장식을 더하거나 제목을 감상적인 문장으로 바꾸려는 요청"
+    ]
+  },
+  "ar": {
+    "name": "شارة النافذة الحرفية",
+    "tagline": "تحوّل المكان والعنصر الأبرز في الصورة إلى شارة دافئة بطابع حرفي شعبي.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، بينما يُختزل المكان في النصف السفلي إلى إطار كبير يحتوي على صورة ظلية صغيرة للعنصر الأبرز. تتكوّن العلامة من مساحات لونية مسطحة يغلب عليها لون دافئ داكن، وتُحفر فيها زخارف صغيرة بفراغات فاتحة، مع حواف خشنة متقطعة كأنها ممسوحة بفرشاة جافة. يُرسم العنصر داخل الإطار بلون ثانٍ بلا خط محيط. تتبع الألوان الصورة في درجات متوسطة مكتومة، مع لمسة واحدة باردة خافتة. تتجمع العلامة والكتابة في وسط الجزء السفلي، وتحيط بهما مساحة واسعة بلون الشوفان الدافئ. أسفل الرسم مباشرة يظهر اسم غرض أو مكان بحروف متباعدة، وإلى جواره كلمة إنجليزية أصغر.",
+    "traits": [
+      "صورة ظلية داخل إطار",
+      "زخارف محفورة بالفراغ",
+      "حواف خشنة ممسوحة",
+      "مساحة بلون الشوفان",
+      "كتابة صغيرة مصاحبة"
+    ],
+    "good": [
+      "صور ذات مكان واضح وعنصر واحد، مثل قطة عند نافذة أو شخص قرب باب",
+      "أغراض يومية مع محيط مقروء، مثل فنجان على طاولة أو نبتة على حافة نافذة",
+      "أماكن ذات إطار أو هيئة معمارية واضحة، مثل باب قديم أو زقاق ضيق"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر كثيرة أو بعلاقات مكانية غير واضحة",
+      "موضوعات تتطلب تفاصيل دقيقة أو ملمساً فوتوغرافياً أو ألواناً معقدة",
+      "طلبات تملأ الفراغ بالزينة أو تستبدل التسمية بجملة تأملية"
+    ]
+  }
+}
