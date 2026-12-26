@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 388"
-  short_description: "窗框徽记：把照片里的空间与主体收成暖燕麦底上的民艺剪影徽记"
+  short_description: "深棕花边框·正负形镂空·帆布袋印花：把照片里的空间与主体收成暖燕麦底上的民艺剪影徽记"
   default_prompt: "Use $xxd-panel-388 to turn my photo into Folk-Craft Window Emblem artwork."

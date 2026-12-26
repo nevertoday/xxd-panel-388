@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 388｜Folk-Craft Window Emblem: keeps the photograph in the upper half and recasts its spatial structure and main subject below as a small, centred folk-craft emblem on warm oatmeal. A broad frame shape holds a smaller subject silhouette, with flat fills, carved-out pale motifs and rough dry-brush edges; the muted colours follow the photograph, led by a deep warm tone and touched with one quiet cool accent. Open space surrounds the mark, with a widely tracked object-or-place title and a smaller English word beneath it. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-388 or asks for a Nordic folk-craft emblem, cutout silhouette, rough handmade mark or oatmeal label from a photo.",
-  "short_description": "窗框徽记：把照片里的空间与主体收成暖燕麦底上的民艺剪影徽记",
+  "short_description": "深棕花边框·正负形镂空·帆布袋印花：把照片里的空间与主体收成暖燕麦底上的民艺剪影徽记",
   "zh-CN": {
-    "name": "窗框徽记",
+    "name": "深棕花边框·正负形镂空·帆布袋印花",
+    "old_name": "窗框徽记",
+    "open": "暖棕粗框落在米底正中，毛边里挖着反白纹样。框内嵌一小块灰调剪影，底下落一行疏朗店名。",
+    "points": [
+      {
+        "title": "粗框挖出爪印就不沉了",
+        "text": "霜草地黑狗那张，外圈这道棕红粗框又宽又实，涂满准显得笨重死沉。框顶挖出半轮太阳、框底挖出一枚反白狗爪印，米底透出来后，厚框立刻变轻变松，衬得中间冷灰小狗更利落。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "拱框右边藏着窗外远楼",
+        "text": "窗台绿萝那张，不细找会错过拱框右边那小块灰影。原图窗外模糊的远楼，缩进框里还留着楼顶几道小白竖格，找着它才明白，这枚标真是照着这张窗台画的，换张盆栽照都对不上。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "「干擦飞白粗边」管的是色块和字边，扫出毛糙漏白，像蘸墨不多时划过粗纸。用时搭上「正负形镂空」挖出白纹，再让字与画同出一支笔；少了这圈飞白，就只剩平板图标。",
+    "trick_prompt": "暖米浅底居中徽标，深暖粗框带干擦飞白粗边并正负形镂空出白纹；主体缩成平涂小剪影嵌入、不勾轮廓，以一抹低纯冷色点缀；下方配同笔触店名与小号英文。",
+    "when": "带门窗、巷口框架或主角单一的照片：窗台盆栽、老木门、草地里的狗。",
     "tagline": "把照片里的空间和主体收成一枚温厚的民艺徽记。",
     "look": "上半保留真实照片，下半把空间概括成一个大框形，让缩小的主体剪影落在框内。深暖色平涂构成主要形状，浅色镂空从中刻出小意象，干擦飞白的粗边带出手作痕迹，主体另用一色且不勾轮廓；配色随照片变化，以含灰中调为主，再点一抹低纯度冷色。徽记与字聚在下半中央，周围是暖燕麦色的宽阔空白；图形下方排一行字距疏朗的物件或地点名称，旁边配更小的英文词。",
     "traits": [
